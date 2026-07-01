@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+.env
+.venv/
+venv/
+
+# KOSSDA raw data and generated outputs
+*.sav
+kossda_*.csv
+fig*.png
+data/*.sav
+data/*.csv
+outputs/*.csv
+outputs/*.png
+outputs/*.jpg
+outputs/*.jpeg
+outputs/*.pdf
